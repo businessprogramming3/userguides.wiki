@@ -45,6 +45,9 @@ On the Configure Security Group page, shown following, choose Select an existing
 
 12. On the Select an existing key pair or create a new key pair page, shown following, choose Create a new key pair and set Key pair name to tutorial-key-pair. Choose Download Key Pair, and then save the key pair file on your local machine. You use this key pair file to connect to your EC2 instance.
 
+
+***
 13. To launch your EC2 instance, choose Launch Instances. On the Launch Status page, shown following, note the identifier for your new EC2 instance, for example: i-7abfcfb8.
 
 14. Once the Instance is booted copy the IP Address and login using Tel Net , go to the ssh settings and click auth browse for the key that you created above and save the session. 
+# # 
