@@ -6,19 +6,19 @@ SQL (Structured Query Language) is a special-purpose programming language design
 
 To properly utilize SQL you must first have a database to work with. This is accomplished by first creating one.
 
-CREATE DATABASE PremierLeague
-USE PremierLeague
+> CREATE DATABASE PremierLeague
+> USE PremierLeague
 
-CREATE TABLE PremierLeagueTable(
+> CREATE TABLE PremierLeagueTable(
 
-Team varChar(16) NOT NULL,
-Points int NOT NULL,
-Rank int NOT NULL,
-Wins int NOT NULL,
-Draws int NOT NULL,
-Losses int NOT NULL
+> Team varChar(16) NOT NULL,
+> Points int NOT NULL,
+> Rank int NOT NULL,
+> Wins int NOT NULL,
+> Draws int NOT NULL,
+> Losses int NOT NULL
 
-);
+> );
 
 # Queries
 
@@ -38,7 +38,7 @@ Queries also often consist of clauses such as:
 
 Some Typical Queries might look like:
 
-SELECT *
-  FROM PremierLeagueTable
-  WHERE Rank < 18
-  ORDER BY Points
+> SELECT *
+>   FROM PremierLeagueTable
+>   WHERE Rank < 18
+>   ORDER BY Points
