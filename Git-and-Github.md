@@ -6,8 +6,8 @@ Once changes are made, you can choose "Upload Files" to submit your changes.  Yo
 
 #Helpful Commands
 `git init` - initializes new repository  
-`git clone` - copies an existing repository to your system
-`git push` - updates files on github with the ones you have modified
-`git status` - shows you which files you have that have been changed or do not exist in the online repository
-`git branch` - displays all branches in a repository, as well as which one you are currently using
-`git remote set-url` - sets the url of the repository you want to work with
+`git clone` - copies an existing repository to your system  
+`git push` - updates files on github with the ones you have modified  
+`git status` - shows you which files you have that have been changed or do not exist in the online repository  
+`git branch` - displays all branches in a repository, as well as which one you are currently using  
+`git remote set-url` - sets the url of the repository you want to work with  
