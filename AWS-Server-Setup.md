@@ -1,5 +1,7 @@
 What is AWS?
 
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1d%2FAmazonWebservices_Logo.svg%2F2000px-AmazonWebservices_Logo.svg.png&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAmazon_Web_Services&docid=JSgXJbxN-7t0-M&tbnid=dYaWE8XWi26sLM%3A&vet=1&w=2000&h=752&bih=662&biw=1366&ved=0ahUKEwjkutm_2NjQAhVBxYMKHYmsBDAQMwg8KAAwAA&iact=mrc&uact=8) 
+
 Amazon Web Services (AWS) is a server hosting service where users can create and run servers for Cloud based computing.
 
 Step 1
@@ -13,6 +15,8 @@ After logging in, use the Services drop down menu in the top left hand corner of
 Step 3- Creating an Instance
 
 On the EC2 dashboard, click the blue "Launch Instance" button that is located in the middle of the screen. Now we must select an Amazon Machine Image (AMI),which contains the software configuration needed to launch your instance.
+
+![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fstatic.iphonelife.com%2Fsites%2Fiphonelife.com%2Ffiles%2Fu31369%2FFig004AWSConsole.jpg&imgrefurl=http%3A%2F%2Fwww.iphonelife.com%2Fblog%2F31369%2Funleash-your-inner-app-developer-part-37-amazon-web-services-your-ios-apps&docid=bjLuimwhAMPtWM&tbnid=d0zx3jBb-IVPTM%3A&vet=1&w=654&h=540&bih=662&biw=1366&ved=0ahUKEwjkutm_2NjQAhVBxYMKHYmsBDAQMwiGASg_MD8&iact=mrc&uact=8)
 
 Step 4- Selecting an AMI
 
