@@ -16,7 +16,7 @@ Step 3- Creating an Instance
 
 On the EC2 dashboard, click the blue "Launch Instance" button that is located in the middle of the screen. Now we must select an Amazon Machine Image (AMI),which contains the software configuration needed to launch your instance.
 
-![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fstatic.iphonelife.com%2Fsites%2Fiphonelife.com%2Ffiles%2Fu31369%2FFig004AWSConsole.jpg&imgrefurl=http%3A%2F%2Fwww.iphonelife.com%2Fblog%2F31369%2Funleash-your-inner-app-developer-part-37-amazon-web-services-your-ios-apps&docid=bjLuimwhAMPtWM&tbnid=d0zx3jBb-IVPTM%3A&vet=1&w=654&h=540&bih=662&biw=1366&ved=0ahUKEwjkutm_2NjQAhVBxYMKHYmsBDAQMwiGASg_MD8&iact=mrc&uact=8)
+
 
 Step 4- Selecting an AMI
 
