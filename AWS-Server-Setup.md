@@ -40,8 +40,6 @@ Choose Next: Add Storage.
 Step 8- Tagging Your Server
 On the Tag Instance page, shown following, set Value for the Name tag to tutorial-web-server, and then choose Next: Configure Security Group.
 
-https://www.google.com/imgres?imgurl=http%3A%2F%2Fcommunity.mis.temple.edu%2Fmis4595sec002fall2015%2Ffiles%2F2015%2F10%2FAWS.png&imgrefurl=http%3A%2F%2Fcommunity.mis.temple.edu%2Fmis4595sec002fall2015%2F2015%2F10%2F06%2Famazon-web-services-aws-and-cloud-applications%2F&docid=CpFw6FWpsOueOM&tbnid=nMmSM-mSgTpnUM%3A&vet=1&w=976&h=503&bih=662&biw=1366&ved=0ahUKEwjkutm_2NjQAhVBxYMKHYmsBDAQMwiTAShMMEw&iact=mrc&uact=8
-
 9. Configure Security Group-
 On the Configure Security Group page, shown following, choose Select an existing security group, and then choose an existing security group, for example: tutorial-securitygroup. The security group must include inbound rules for SSH and HTTP access.
 
